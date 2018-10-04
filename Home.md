@@ -1,5 +1,8 @@
 Welcome to the uav wiki!
 
+安全
+射桨，断桨 - 护目镜
+
 UAV projects - 
 1. cleanflight  
 http://cleanflight.com/  
